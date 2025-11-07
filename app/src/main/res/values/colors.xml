@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu cơ bản -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Màu chủ đạo cho ứng dụng -->
+    <color name="purple_500">#673AB7</color>
+    <color name="purple_700">#512DA8</color>
+    <color name="orange_500">#FF5722</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="blue_500">#2196F3</color>
+
+    <!-- Màu nền và text -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="text_primary">#2E2E2E</color>
+    <color name="text_secondary">#555555</color>
+</resources>

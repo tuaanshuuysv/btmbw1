@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Baitap01</string>
+    <string name="student_info_title">THÔNG TIN SINH VIÊN</string>
+    <string name="student_name">👤 Họ tên: Nguyễn Tuấn Huy</string>
+    <string name="student_id">🆔 MSSV: 22110334</string>
+    <string name="student_class">🏫 Lớp: 22110ST1B</string>
+    <string name="student_faculty">🎓 Khoa: Công nghệ thông tin</string>
+
+    <string name="array_input_title">NHẬP MẢNG SỐ</string>
+    <string name="array_input_hint">Nhập các số cách nhau bởi dấu phẩy (ví dụ: 1,2,3,4,5)</string>
+    <string name="button_test_array">🔢 Phân loại số chẵn/lẻ</string>
+
+    <string name="string_processing_title">XỬ LÝ CHUỖI KÝ TỰ</string>
+    <string name="input_hint">Nhập chuỗi ký tự...</string>
+    <string name="button_process">🔄 Đảo ngược và in hoa</string>
+    <string name="result_placeholder">📝 Kết quả sẽ hiển thị ở đây...</string>
+</resources>
